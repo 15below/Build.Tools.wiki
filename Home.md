@@ -45,7 +45,7 @@ Write them in NUnit and call the dll [something].Tests.dll. Patches and conventi
 
 Put them in a dll called [something].Features.dll.
 
-### How do I run more than one set of SpecFlow features to run?
+### How do I get more than one set of SpecFlow features to run?
 
 Sorry, we don't support that yet. Why not send a patch?
 
