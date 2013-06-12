@@ -39,11 +39,11 @@ As such, if your project's assemblyinfo file contains an AssemblyInformationalVe
 
 ### How do I get my unit tests to run?
 
-Write them in NUnit and call the dll <something>.Tests.dll. Patches and conventions for other test libraries accepted.
+Write them in NUnit and call the dll [something].Tests.dll. Patches and conventions for other test libraries accepted.
 
 ### How do I get my SpecFlow features to run?
 
-Put them in a dll called <something>.Features.dll.
+Put them in a dll called [something].Features.dll.
 
 ### How do I run more than one set of SpecFlow features to run?
 
