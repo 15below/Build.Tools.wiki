@@ -56,3 +56,7 @@ They're F# script files. F# was added to the official .net family of languages i
 ### What's this FAKE thing?
 
 FAKE (F# make) is both an executable wrapper around F# interactive, and a set of helper libraries that can be referenced from fsx scripts (or any .net code, for that matter). The scripts in the Build.Tools project are designed to be run by FAKE which provides things like timing metrics and target dependency resolution. A specific version of FAKE is included within the repository so that you can just sub-module it and go without having to worry about dependencies. You can [check out the FAKE project pages if you want to know more](https://github.com/fsharp/FAKE).
+
+### You keep on saying .net. Will this work on Mono?
+
+Probably not. The NUnit and SpecFlow runners assume they are running on Windows at the moment. Patches to make the scripts Mono compatible would be gratefully accepted.
