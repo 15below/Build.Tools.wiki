@@ -17,3 +17,5 @@ The 'Packaging.fsx` script includes two functions :
 
 * pushDeploy which looks for nupkg files in the folder defined by `packaging:deployoutput` and if any are found attempts to push them to a NuGet library. This expects a couple of additional configuration items, `packaging:deploypushurl` which is the url of the NuGet library and `packaging:deployapikey` which is the API access key required to upload packages to the NuGet library.
 
+* constrain allows you to post process nupkg to change unconstrained dependencies (e.g. "1.2.3") to a more sensible _HighestMinor_ strategy (e.g. "[1.2.3,2)"
+
