@@ -13,9 +13,9 @@ The `Versioning.fsx` script includes a function called updateDeploy which looks 
 #### Packaging
 The 'Packaging.fsx` script includes two functions :
 
-* packageDeploy which looks for Nuspecs contained in a deploy folder and then uses NuGet.exe to compile the nupkg file. This function expects an additional configuration item named `packaging:deployoutput` that is the location that nupkg files will be generated.
+* _packageDeploy_ which looks for Nuspecs contained in a deploy folder and then uses NuGet.exe to compile the nupkg file. This function expects an additional configuration item named `packaging:deployoutput` that is the location that nupkg files will be generated.
 
-* pushDeploy which looks for nupkg files in the folder defined by `packaging:deployoutput` and if any are found attempts to push them to a NuGet library. This expects a couple of additional configuration items, `packaging:deploypushurl` which is the url of the NuGet library and `packaging:deployapikey` which is the API access key required to upload packages to the NuGet library.
+* _pushDeploy_ which looks for nupkg files in the folder defined by `packaging:deployoutput` and if any are found attempts to push them to a NuGet library. This expects a couple of additional configuration items, `packaging:deploypushurl` which is the url of the NuGet library and `packaging:deployapikey` which is the API access key required to upload packages to the NuGet library.
 
-* constrain allows you to post process nupkg to change unconstrained dependencies (e.g. "1.2.3") to a more sensible _HighestMinor_ strategy (e.g. "[1.2.3,2)"
+* _constrain_ allows you to post process nupkg to change unconstrained dependencies (e.g. "1.2.3") to a more sensible _HighestMinor_ strategy (e.g. "[1.2.3,2)")
 
