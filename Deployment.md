@@ -11,7 +11,7 @@ Follow the directions in [[Changing the default build process]] and then modify 
 The `Versioning.fsx` script includes a function called updateDeploy which looks for NuSpecs contained in a Deploy folder. Any that are found then have their version updated to reflect the current build.
 
 #### Packaging
-The 'Packaging.fsx` script includes two functions :
+The 'Packaging.fsx` script includes a few functions :
 
 * _packageDeploy_ which looks for Nuspecs contained in a deploy folder and then uses NuGet.exe to compile the nupkg file. This function expects an additional configuration item named `packaging:deployoutput` that is the location that nupkg files will be generated.
 
