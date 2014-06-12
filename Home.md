@@ -25,10 +25,12 @@ Of course, see [[Changing the default build process]] for more information.
 
 By default, it will only publish at all if it is running on a build server (tested on TeamCity, others should be detected in most circumstances).
 
-As well as running on the build server, you will also need to supply the following configuration values either on the command line or as environment variables. We would recommend the later in most cases.
+As well as running on the build server, you will also need to supply the following configuration values either on the command line or as environment variables. We would recommend the latter in most cases.
 
-* pushurl
-* apikey
+* pushto - either **dir** or **url**
+* pushdir - push files to a directory / UNC path
+* pushurl - push files to a nuget feed
+* apikey - api key for the nuget feed
 
 Finally, Build.Tools will only attempt to create packages from projects that have a matching .nuspec file in the same directory as the proj file.
 
