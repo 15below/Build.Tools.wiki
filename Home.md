@@ -46,6 +46,9 @@ As such, if your project's assemblyinfo file contains an AssemblyInformationalVe
 
 Write them in NUnit and call the dll [something].Tests.dll. Patches and conventions for other test libraries accepted.
 
+If you are using nuget, we'll try and pull down the NUnit test runner automatically. For Paket, make sure
+you add NUnit.Runners to your paket.dependencies to take full advantage Paket's rapid restores and sensible version management.
+
 ### How do I get my SpecFlow features to run?
 
 Put them in a dll called [something].Features.dll.
