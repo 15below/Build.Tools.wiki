@@ -19,3 +19,9 @@ The 'Packaging.fsx` script includes a few functions :
 
 * _constrain_ allows you to post process the nupkg output directory to change unconstrained dependencies (e.g. "1.2.3") to a more sensible _HighestMinor_ strategy (e.g. "[1.2.3,2)")
 
+#### Grunt
+The 'Grunt.fsx` script requires that node js and the grunt-cli node module is installed globally :
+The following functions are available :
+* _install_ which installs all node packages specified in the package.json within the current directory.
+
+* _run_ which will run grunt using the gruntfile.js in the current directory. The configuration passed to this function can enable grunt to run in --verbose mode by specifying "grunt:verbose","true". The grunt environment --env can also be specified via the "grunt:environment","your environment name".
