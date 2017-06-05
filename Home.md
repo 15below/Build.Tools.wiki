@@ -10,7 +10,7 @@ Check out the overview at http://15below.github.io/Build.Tools
 
 ### How do I use it?
 
-We pull this repository into other repositories for building using the paket GitHub dependencies (https://fsprojects.github.io/Paket/github-dependencies.html)
+We pull this repository into other repositories for building using [Paket GitHub dependencies](https://fsprojects.github.io/Paket/github-dependencies.html)
 
 By adding this dependency, you automatically (though paket magic) get FAKE.
 
