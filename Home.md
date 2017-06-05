@@ -10,11 +10,16 @@ Check out the overview at http://15below.github.io/Build.Tools
 
 ### How do I use it?
 
-[Create a submodule](http://git-scm.com/book/en/Git-Tools-Submodules) of Build.Tools at the root of your source repository called tools.
+We pull this repository into other repositories for building using the paket GitHub dependencies (https://fsprojects.github.io/Paket/github-dependencies.html)
 
-Then create a batch file `build.bat` with:
+By adding this dependency, you automatically (though paket magic) get FAKE.
 
-    tools\Fake\FAKE.exe tools\Core.fsx "tools=tools" "solution=src\MySolution.sln"
+You can then have a build batch file script (we call ours `build.bat`) which does (assuming paket bootstrapper is in a .paket folder & your solution file is in the root of src)
+
+```
+.paket\paket.bootstrapper.exe --run restore
+packages\FAKE\tools\FAKE.exe paket-files\15below\Build.Tools\Core.fsx "solution=src\MySolution.sln"
+```
 
 Running the batch file will carry out all of the operations above, except publishing NuGet packages; you'll need to give it a bit more information for that.
 
